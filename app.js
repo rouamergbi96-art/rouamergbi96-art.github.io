@@ -43,6 +43,7 @@ const translations = {
     p2_desc: "Plateforme de détection des menaces avec Angular 20 et API REST Node.js / Express 5 / MongoDB Atlas : authentification JWT + cookies httpOnly, révocation de sessions, tableau de bord analytique et tests Supertest.",
     p3_desc: "Application web responsive de quiz interactifs en direct (7 écrans) : tableau de bord administrateur avec filtres, création de quiz, participation en temps réel, analytique des résultats et manifeste PWA.",
     p4_desc: "Scène 3D animée générée par script Python sous Blender (équipe de 3) : 586 objets, 67 matériaux, 15 lumières, personnage riggé (19 os, IK), 14 caméras et pipeline automatisé de rendu et montage vidéo 1080p.",
+    p5_desc: "Site web bancaire de 9 pages conçu en HTML5, CSS3 et JavaScript : offres, cartes bancaires, simulateur de crédit, prise de rendez-vous, gestion de file d’attente et espace contact.",
     details_btn: "Détails →",
     skills_title: "Compétences, Formation & Certificats",
     tech_stack_title: "Compétences techniques",
@@ -107,6 +108,7 @@ const translations = {
     p2_desc: "Threat detection platform built with Angular 20 and Node.js / Express 5 / MongoDB Atlas: in-memory JWT + httpOnly refresh cookies, session revocation, analytics dashboard, and Supertest suite.",
     p3_desc: "Responsive 7-screen live quiz web platform: admin dashboard with filtering, quiz builder, live participation, results analytics, and PWA manifest.",
     p4_desc: "Script-generated animated 3D scene in Python & Blender (team of 3): 586 objects, 67 materials, 15 lights, rigged IK character (19 bones), 14 cameras, and automated 1080p render/edit pipeline.",
+    p5_desc: "9-page banking website built in HTML5, CSS3, and JavaScript: offers, bank cards, loan simulator, appointment booking, queue ticketing, and contact.",
     details_btn: "Details →",
     skills_title: "Skills, Education & Activities",
     tech_stack_title: "Technical Skills",
@@ -201,6 +203,28 @@ const projectDetails = {
       ]
     },
     tags: ["HTML5", "CSS3", "JavaScript", "PWA"]
+  },
+  stbpro: {
+    kind: "Web · HTML5 / CSS3 / JavaScript",
+    title: "STB PRO — Site Web Bancaire",
+    repo: "https://github.com/rouamergbi96-art/stb-pro",
+    fr: {
+      summary: "Site web bancaire de 9 pages réalisé lors de mon stage à l’agence STB Bank d’El Hamma.",
+      bullets: [
+        "Pages dédiées : Accueil, Cartes, Offres & Crédits, STB Direct, Simulateur de crédit, File d’attente, Rendez-vous, Mes RDV et Contact.",
+        "Simulateur interactif de crédit et gestion côté client des tickets et rendez-vous.",
+        "Design responsive sans dépendances externes."
+      ]
+    },
+    en: {
+      summary: "9-page banking web application built during my internship at STB Bank, El Hamma branch.",
+      bullets: [
+        "Dedicated pages: Home, Cards, Offers & Loans, STB Direct, Loan Simulator, Queue Ticketing, Appointments, My Appointments, and Contact.",
+        "Interactive loan calculator and client-side queue & appointment management.",
+        "Responsive layout with zero external dependencies."
+      ]
+    },
+    tags: ["HTML5", "CSS3", "JavaScript"]
   },
   loft: {
     kind: "3D & Automatisation · Python & Blender",
