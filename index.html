@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Roua MERGBI — Étudiante en 3e année de Licence en Sciences de l'Informatique à l'ISIMG, développeuse Full-Stack & Android, à la recherche d'un stage PFE (4 à 6 mois)." />
+  <title>Roua MERGBI — Portfolio Développeuse Full-Stack &amp; Mobile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="brand">
+        <span class="brand-mark">RM</span>
+        <span class="brand-text">Roua MERGBI</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#profil" data-i18n="nav_profile">Profil</a>
+        <a href="#experiences" data-i18n="nav_experience">Expériences</a>
+        <a href="#projets" data-i18n="nav_projects">Projets</a>
+        <a href="#competences" data-i18n="nav_skills">Compétences</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="icon-btn" type="button" aria-label="Changer de langue">EN</button>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Changer le thème">☀</button>
+        <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container" id="profil">
+      <div class="hero-content">
+        <div class="availability-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_badge">Disponible — Recherche un stage PFE (4 à 6 mois)</span>
+        </div>
+        <h1>Roua <span class="accent">MERGBI</span></h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          Étudiante en 3e année de Licence en Sciences de l’Informatique à l’ISIMG — Développement Web Full-Stack, Mobile Android &amp; Intégration IA
+        </p>
+        <p class="hero-bio" data-i18n="hero_bio">
+          Motivée, sérieuse et passionnée par les nouvelles technologies, j’ai conçu des applications concrètes allant du mobile Android (Java, TensorFlow Lite, Gemini) au web full-stack (Symfony 7, Angular 20, Node.js/Express). Je souhaite mettre mes compétences en pratique au sein d’une équipe technique pour mon Projet de Fin d’Études.
+        </p>
+        <div class="hero-cta">
+          <a href="#projets" class="btn btn-primary" data-i18n="cta_projects">Voir mes projets</a>
+          <a href="assets/Roua_MERGBI_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="cta_cv">Télécharger le CV (PDF)</a>
+          <a href="https://github.com/rouamergbi96-art" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="hero-card-row">
+          <span class="meta-label" data-i18n="meta_location_lbl">Localisation</span>
+          <span class="meta-val">Gabès, Tunisie</span>
+        </div>
+        <div class="hero-card-row">
+          <span class="meta-label" data-i18n="meta_degree_lbl">Formation</span>
+          <span class="meta-val" data-i18n="meta_degree_val">Licence Informatique &amp; Multimédia (ISIMG, 2024–2027)</span>
+        </div>
+        <div class="hero-card-row">
+          <span class="meta-label" data-i18n="meta_languages_lbl">Langues</span>
+          <span class="meta-val" data-i18n="meta_languages_val">Arabe · Français (B2) · Anglais (B2) · Allemand</span>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong>2</strong>
+            <span data-i18n="stat_internships">Stages réalisés</span>
+          </div>
+          <div class="stat-box">
+            <strong>4+</strong>
+            <span data-i18n="stat_projects">Projets complets</span>
+          </div>
+          <div class="stat-box">
+            <strong>2027</strong>
+            <span data-i18n="stat_grad">Promotion</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Experience -->
+    <section class="section container" id="experiences">
+      <div class="section-head">
+        <h2 data-i18n="exp_title">Expériences Professionnelles</h2>
+        <p data-i18n="exp_sub">Stages réalisés en développement mobile Android et développement web</p>
+      </div>
+
+      <div class="timeline">
+        <article class="card timeline-card">
+          <div class="card-top">
+            <div>
+              <h3 data-i18n="exp1_role">Stagiaire développeuse Android — CTCPG, Gabès</h3>
+              <p class="org" data-i18n="exp1_org">Centre Technique des Cultures Protégées et Géothermiques · Application SmartSerre</p>
+            </div>
+            <span class="date-badge" data-i18n="exp1_date">Juil. 2026 – Août 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li data-i18n="exp1_b1">Développement en Java de 11 écrans : connexion, profil agriculteur, tableau de bord, détails d’une serre, historique et irrigation.</li>
+            <li data-i18n="exp1_b2">Données temps réel avec Firebase Authentication et Cloud Firestore, avec règles de sécurité par rôle.</li>
+            <li data-i18n="exp1_b3">Carte des 8 sources géothermiques (Google Maps SDK), météo et conseils de pulvérisation (OpenWeatherMap).</li>
+            <li data-i18n="exp1_b4">Scanner de maladies des plantes par IA : modèle TensorFlow Lite embarqué et API Gemini.</li>
+            <li data-i18n="exp1_b5">Alertes prédictives, calendrier cultural, graphiques (MPAndroidChart), export PDF multipages et interface bilingue FR / AR.</li>
+          </ul>
+          <div class="tags">
+            <span>Android</span><span>Java</span><span>Firebase</span><span>TensorFlow Lite</span><span>Gemini API</span><span>Google Maps SDK</span>
+          </div>
+        </article>
+
+        <article class="card timeline-card">
+          <div class="card-top">
+            <div>
+              <h3 data-i18n="exp2_role">Stagiaire développeuse web — STB Bank, agence d’El Hamma</h3>
+              <p class="org" data-i18n="exp2_org">Société Tunisienne de Banque · Site web bancaire STB PRO</p>
+            </div>
+            <span class="date-badge" data-i18n="exp2_date">Juin 2026 – Juil. 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li data-i18n="exp2_b1">Conception d’un site bancaire de 9 pages en HTML, CSS et JavaScript : offres, cartes, simulateur de crédit, prise de rendez-vous, ticket et contact.</li>
+            <li data-i18n="exp2_b2">Gestion de file d’attente et de rendez-vous côté client avec interface bilingue français / anglais.</li>
+          </ul>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bilingue FR/EN</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projets">
+      <div class="section-head row-between">
+        <div>
+          <h2 data-i18n="proj_title">Projets Sélectionnés</h2>
+          <p data-i18n="proj_sub">Applications full-stack, sécurité, interfaces web et automatisation 3D</p>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Filtrer les projets">
+          <button class="filter-btn active" data-filter="all" type="button" data-i18n="filter_all">Tous</button>
+          <button class="filter-btn" data-filter="fullstack" type="button" data-i18n="filter_fullstack">Full-Stack</button>
+          <button class="filter-btn" data-filter="web" type="button" data-i18n="filter_web">Web / UI</button>
+          <button class="filter-btn" data-filter="automation" type="button" data-i18n="filter_3d">3D &amp; Python</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card" data-category="fullstack" data-project="glamaura">
+          <div class="project-kind">Full-Stack · E-Commerce &amp; IA</div>
+          <h3>GlamAura</h3>
+          <p class="project-desc" data-i18n="p1_desc">
+            Plateforme e-commerce de luxe (parfums et cosmétiques) développée sous Symfony 7.4 avec gestion de catalogue, panier en session, commandes, codes promo, quiz personnalisé et chatbot IA Gemini.
+          </p>
+          <div class="tags">
+            <span>Symfony 7.4</span><span>PHP 8.2</span><span>MySQL 8</span><span>Firebase</span><span>Docker</span><span>Gemini API</span>
+          </div>
+          <div class="project-actions">
+            <button class="link-btn open-modal" type="button" data-project="glamaura" data-i18n="details_btn">Détails →</button>
+            <a href="https://github.com/rouamergbi96-art/glamaura" target="_blank" rel="noopener" class="link-btn">Code GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="fullstack" data-project="cybersecurity">
+          <div class="project-kind">Full-Stack · Cybersécurité</div>
+          <h3>Cybersecurity AI</h3>
+          <p class="project-desc" data-i18n="p2_desc">
+            Plateforme de détection des menaces avec Angular 20 et API REST Node.js / Express 5 / MongoDB Atlas : authentification JWT + cookies httpOnly, révocation de sessions, tableau de bord analytique et tests Supertest.
+          </p>
+          <div class="tags">
+            <span>Angular 20</span><span>TypeScript</span><span>Node.js</span><span>Express 5</span><span>MongoDB</span><span>JWT</span>
+          </div>
+          <div class="project-actions">
+            <button class="link-btn open-modal" type="button" data-project="cybersecurity" data-i18n="details_btn">Détails →</button>
+            <a href="https://github.com/rouamergbi96-art/cybersecurity-ai" target="_blank" rel="noopener" class="link-btn">Code GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="web" data-project="webquiz">
+          <div class="project-kind">Web · Plateforme Interactive</div>
+          <h3>Testiny (WebQuiz)</h3>
+          <p class="project-desc" data-i18n="p3_desc">
+            Application web responsive de quiz interactifs en direct (7 écrans) : tableau de bord administrateur avec filtres, création de quiz, participation en temps réel, analytique des résultats et manifeste PWA.
+          </p>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PWA</span>
+          </div>
+          <div class="project-actions">
+            <button class="link-btn open-modal" type="button" data-project="webquiz" data-i18n="details_btn">Détails →</button>
+            <a href="https://github.com/rouamergbi96-art/webquiz" target="_blank" rel="noopener" class="link-btn">Code GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="automation" data-project="loft">
+          <div class="project-kind">3D &amp; Automatisation · ISIMG</div>
+          <h3>Loft Nocturne</h3>
+          <p class="project-desc" data-i18n="p4_desc">
+            Scène 3D animée générée par script Python sous Blender (équipe de 3) : 586 objets, 67 matériaux, 15 lumières, personnage riggé (19 os, IK), 14 caméras et pipeline automatisé de rendu et montage vidéo 1080p.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>Blender</span><span>JavaScript</span><span>Automatisation</span>
+          </div>
+          <div class="project-actions">
+            <button class="link-btn open-modal" type="button" data-project="loft" data-i18n="details_btn">Détails →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills & Education -->
+    <section class="section container" id="competences">
+      <div class="section-head">
+        <h2 data-i18n="skills_title">Compétences, Formation &amp; Certificats</h2>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3 class="subhead" data-i18n="tech_stack_title">Compétences techniques</h3>
+          <div class="skill-group">
+            <h4 data-i18n="sk_mobile">Mobile</h4>
+            <div class="tags">
+              <span>Android</span><span>Java</span><span>Android Studio</span><span>Gradle</span><span>Material Design</span><span>RecyclerView</span><span>Google Maps SDK</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4 data-i18n="sk_web">Web &amp; Back-end</h4>
+            <div class="tags">
+              <span>Angular 20</span><span>TypeScript</span><span>Symfony 7</span><span>PHP 8</span><span>Node.js</span><span>Express</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Twig</span><span>API REST</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h4 data-i18n="sk_data">Données, IA &amp; Outils</h4>
+            <div class="tags">
+              <span>MySQL</span><span>Doctrine ORM</span><span>MongoDB</span><span>Firebase Auth</span><span>Cloud Firestore</span><span>TensorFlow Lite</span><span>Gemini API</span><span>Docker</span><span>Python</span><span>Blender</span><span>Git</span><span>GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="subhead" data-i18n="edu_cert_title">Formation &amp; Activités</h3>
+          <div class="edu-item">
+            <div class="edu-top">
+              <strong data-i18n="edu1_title">Licence en Sciences de l’Informatique — Informatique et Multimédia</strong>
+              <span>2024 – 2027</span>
+            </div>
+            <p class="muted" data-i18n="edu1_sub">ISIMG — Institut Supérieur d’Informatique et de Multimédia de Gabès · 3e année en cours</p>
+          </div>
+          <div class="edu-item">
+            <div class="edu-top">
+              <strong data-i18n="edu2_title">Baccalauréat Sciences expérimentales</strong>
+              <span>2024</span>
+            </div>
+            <p class="muted" data-i18n="edu2_sub">Gouvernorat de Gabès</p>
+          </div>
+          <hr class="sep" />
+          <ul class="bullet-list compact">
+            <li data-i18n="cert1">Compétition de programmation (algorithmique) — JCI Médenine, ISIM Médenine, févr. 2025.</li>
+            <li data-i18n="cert2">Formation Leadership — programme YIEP, Institut International de Débats, 2026.</li>
+            <li data-i18n="cert3">Membre active de l’IEEE et de l’AISAIC.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="card contact-card">
+        <div>
+          <h2 data-i18n="contact_title">Discutons de votre stage PFE</h2>
+          <p class="muted" data-i18n="contact_sub">
+            Disponible pour un stage de fin d’études de 4 à 6 mois en développement web full-stack, mobile Android ou intégration IA.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:rouamergbi96@gmail.com" class="btn btn-primary">rouamergbi96@gmail.com</a>
+          <button id="copyEmailBtn" type="button" class="btn btn-secondary" data-i18n="copy_email">Copier l’e-mail</button>
+          <a href="tel:+21620152759" class="btn btn-ghost">+216 20 152 759</a>
+          <a href="https://github.com/rouamergbi96-art" target="_blank" rel="noopener" class="btn btn-ghost">github.com/rouamergbi96-art ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>&copy; 2026 Roua MERGBI · Gabès, Tunisie</span>
+    <a href="assets/Roua_MERGBI_CV.pdf" target="_blank" rel="noopener" data-i18n="footer_cv">CV PDF</a>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="projectModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button id="closeModal" class="modal-close" type="button" aria-label="Fermer">&times;</button>
+      <div id="modalKind" class="project-kind"></div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalSummary" class="modal-summary"></p>
+      <ul id="modalBullets" class="bullet-list"></ul>
+      <div id="modalTags" class="tags"></div>
+      <div class="modal-footer">
+        <a id="modalRepoLink" href="#" target="_blank" rel="noopener" class="btn btn-primary hidden">Voir sur GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
